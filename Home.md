@@ -3,13 +3,12 @@ Welcome to **Limelight**- the open source implementation of NVIDIA Gamestream th
 
 This wiki focuses on the Android implementation of Limelight.
 
-## Navigation
-| **Limelight Overview**  | **Setup Guide** | **Troubleshooting**| **Project and Community**|
+## Navigation 
+| **[Limelight Overview](https://github.com/limelight-stream/limelight-android/wiki/Limelight-Overview)** | **[Setup Guide](https://github.com/limelight-stream/limelight-android/wiki/Setup-Guide)** | **[Troubleshooting](https://github.com/limelight-stream/limelight-android/wiki/Troubleshooting)**|**[Project and Community](https://github.com/limelight-stream/limelight-android/wiki/Project-and-Community)**|
 |:-----:|:-----:|:-----:|:-----:|
 | Introducing Limelight - what it does and where it came from.  | Step-by-step guide on how to get started with Limelight. | Guide to troubleshooting Limelight issues. | About the developers, community, and how to contribute. |
 
 ## Questions? Comments? Need Help? 
-If you can't find your answer in any of the other wiki pages, check out our Contact page (under construction) to get in touch. 
-
+If you can't find your answer in any of the other wiki pages, check out our [Get In Touch](https://github.com/limelight-stream/limelight-android/wiki/Get-In-Touch) page.
 
 This page under construction - check back soon!
