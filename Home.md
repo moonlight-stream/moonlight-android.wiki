@@ -12,4 +12,6 @@ This wiki focuses on the Android implementation of Limelight.
 ## Questions? Comments? Need Help? 
 If you can't find your answer in any of the other wiki pages, check out our [Get In Touch](https://github.com/limelight-stream/limelight-android/wiki/Get-In-Touch) page.
 
+***
+
 This page under construction - check back soon!
