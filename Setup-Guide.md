@@ -1,6 +1,6 @@
 In this guide: 
-* [Prerequisites]()
-* [Quick Setup Instructions]()
+* [Prerequisites](https://github.com/limelight-stream/limelight-android/wiki/Setup-Guide#prerequisites)
+* [Quick Setup Instructions](https://github.com/limelight-stream/limelight-android/wiki/Setup-Guide#quick-setup-instructions)
 
 ***
 
