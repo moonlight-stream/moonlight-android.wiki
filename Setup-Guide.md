@@ -1,7 +1,37 @@
-##Instructions:
+In this guide: 
+* [Prerequisites]()
+* [Quick Setup Instructions]()
+
+***
+
+###Prerequisites: 
+**PC Requirements** 
+
+* NVIDIA GeForce GTX 600/700/800/900 series or GTX 600M/700M/800M series GPU (GT-series GPUs won't work)
+* NVIDIA GeForce Experience (GFE) 2.1.1 or higher
+
+**Controller**
+
+Most controllers will work just fine, but the following have been tested:
+* Xbox 360 wired/wireless
+* PS3 wired (with Sixaxis Enabler app) or wireless (with SixAxis Controller app)
+* PS4 wired via USB
+* MOGA controller (see note below)
+* Amazon Fire Game Controller
+* Shield integrated controller
+
+_MOGA controller users_:
+If your controller has a switch with A and B, it must be switched to B to be used for streaming. If you have no switch, use the MOGA Universal Driver app.
+
+_SixAxis controller users_:
+Use SixAxis in "Native Gamepad" mode for Limelight. The default button mapping needs to be adjusted to match the standard controller layout for streaming.
+
+###Quick Setup Instructions:
 1. Make sure GeForce Experience is installed, updated, and that you've scanned for games.
 2. In most cases, your PC will show up automatically in the PC list. Click the entry in the PC list to start pairing.
 3. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog.
 4. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream.
 
-This page under construction
+***
+
+This page is under construction
