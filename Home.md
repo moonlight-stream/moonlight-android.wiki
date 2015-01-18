@@ -1,5 +1,6 @@
+![](https://github.com/limelight-stream/limelight-android/blob/master/app/src/main/res/drawable-xhdpi/ic_launcher.png)
 ## Introduction
-Welcome to **Limelight**- the open source implementation of NVIDIA Gamestream that allows you to to stream your collection of Steam games from your PC to another device. If this is your first time hearing about Limelight, we recommend you start at the [Limelight website](http://limelight-stream.com). 
+Welcome to **Limelight** - the open source implementation of NVIDIA Gamestream that allows you to to stream your collection of Steam games from your PC to another device. If this is your first time hearing about Limelight, we recommend you start at the [Limelight website](http://limelight-stream.com). 
 
 This wiki focuses on the Android implementation of Limelight.
 
