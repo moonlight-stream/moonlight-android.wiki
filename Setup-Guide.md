@@ -4,7 +4,7 @@ In this guide:
 
 ***
 
-###Prerequisites: 
+##Prerequisites
 **PC Requirements** 
 
 * NVIDIA GeForce GTX 600/700/800/900 series or GTX 600M/700M/800M series GPU (GT-series GPUs won't work)
@@ -26,7 +26,7 @@ If your controller has a switch with A and B, it must be switched to B to be use
 _SixAxis controller users_:
 Use SixAxis in "Native Gamepad" mode for Limelight. The default button mapping needs to be adjusted to match the standard controller layout for streaming.
 
-###Quick Setup Instructions:
+##Quick Setup Instructions:
 1. Make sure GeForce Experience is installed, updated, and that you've scanned for games.
 2. In most cases, your PC will show up automatically in the PC list. Click the entry in the PC list to start pairing.
 3. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog.
