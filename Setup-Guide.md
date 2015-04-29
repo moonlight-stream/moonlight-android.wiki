@@ -26,6 +26,10 @@ If your controller has a switch with A and B, it must be switched to B to be use
 _SixAxis controller users_:
 Use SixAxis in "Native Gamepad" mode. The default button mapping needs to be adjusted to match the standard controller layout for streaming.
 
+**External Mouse and Keyboard**
+
+Using an external mouse as a relative input on Android requires a rooted device. If you want to use an external mouse on your rooted device, you should download "Moonlight for Rooted Devices" on the Play Store or app-root-release.apk from releases.
+
 ##Quick Setup Instructions:
 1. Make sure GeForce Experience is installed, updated, and that you've scanned for games.
 2. In most cases, your PC will show up automatically in the PC list. Click the entry in the PC list to start pairing.
