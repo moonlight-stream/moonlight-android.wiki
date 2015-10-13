@@ -53,6 +53,7 @@ You can stream any almost any game or app by adding the EXE file to GFE manually
 
 ##Using Moonlight to stream your entire desktop
 Follow the steps above for adding a custom program, but for the path use: C:\windows\system32\mstsc.exe
+
 You can rename the remote desktop entry using the edit button. When you click this entry, you will see your full desktop where you can run whatever you want.
 
 ***
