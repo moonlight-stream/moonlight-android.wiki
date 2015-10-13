@@ -36,8 +36,11 @@ Using an external mouse as a relative input on Android requires a rooted device.
 
 ##Quick Setup Instructions
 1. Make sure GeForce Experience is installed, updated, and that you've scanned for games.
-2. In most cases, your PC will show up automatically in the PC list. Click the entry in the PC list to start pairing.
-3. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog.
+
+2. In most cases, your PC will show up automatically in the PC list. Click the entry in the PC list to start pairing. If not, click the plus button and add your PC using its IP address. If this doesn't work, try the troubleshooting steps [here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
+
+3. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog. If you don't see a pairing dialog, try the troubleshooting steps [here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
+
 4. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream.
 
 ##Streaming over the Internet
