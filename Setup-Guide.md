@@ -35,7 +35,7 @@ Use SixAxis in "Native Gamepad" mode. The default button mapping needs to be adj
 Using an external mouse as a relative input on Android requires a rooted device. If you want to use an external mouse on your rooted device, you should download "Moonlight for Rooted Devices" on the Play Store or app-root-release.apk from releases.
 
 ##Quick Setup Instructions
-1. Make sure GeForce Experience is installed, updated, and that you've scanned for games.
+1. Make sure GeForce Experience is installed, updated, and that you've scanned for games. You should see the NVIDIA icon in your system tray. If you don't, try rebooting your machine or reinstalling GeForce Experience.
 
 2. In most cases, your PC will show up automatically in the PC list. Click the entry in the PC list to start pairing. If not, click the plus button and add your PC using its IP address. If this doesn't work, try the troubleshooting steps [here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
 
