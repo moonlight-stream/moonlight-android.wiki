@@ -7,13 +7,14 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 * [Bluetooth-related streaming issues](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting#bluetooth-related-streaming-issues)
 
 ### Moonlight crashes
-1. Please [send an email](https://github.com/moonlight-stream/moonlight-android/wiki/Get-In-Touch) with the crash report included. 
+1. Please [send an email](https://github.com/moonlight-stream/moonlight-android/wiki/Get-In-Touch) with details about the crash.
 
 ### Can't pair or stream at all
 1. Reboot your PC and device.
 2. Disable your PC's firewall.
 3. Open GeForce Experience and scan for games.
-4. If all else fails: uninstall GeForce drivers, reboot, clean install GeForce drivers, and reboot again.
+4. Make sure the NVIDIA Streaming Service is enabled and running.
+4. If all else fails: uninstall GeForce Experience, reboot, clean install GeForce Experience, and reboot again.
 
 ### Video is choppy or laggy
 1. Try streaming with Bluetooth disabled to see if your device has the Bluetooth issue detailed below.
