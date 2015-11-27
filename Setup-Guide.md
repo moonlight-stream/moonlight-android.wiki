@@ -1,6 +1,7 @@
 In this guide: 
 * [Prerequisites](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#prerequisites)
 * [Quick Setup Instructions](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#quick-setup-instructions)
+* [Touchscreen Controls for Android or iOS](https://github.com/moonlight-stream-moonlight-android/wiki/Setup-Guide#touchscreen-controls-for-android-or-iOSS)
 * [Streaming over the Internet](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet)
 * [Using a gamepad connected to the PC instead of the streaming device](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#using-a-gamepad-connected-to-the-pc-instead-of-the-streaming-device)
 * [Adding custom programs that are not automatically found](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#adding-custom-programs-that-are-not-automatically-found)
@@ -76,6 +77,17 @@ Using an external mouse as a relative input on Android requires a rooted device.
 4. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog. If you don't see a pairing dialog, try the [troubleshooting steps here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
 
 5. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream.
+
+##Touschreen Controls for Android or iOS
+
+Moonlight for Android and iOS use the touch screen as a way of controlling the mouse cursor. Multi-touch devices can emulate more mouse functions than single-touch devices.
+
+* Swiping across the screen moves the mouse cursor in the direction of the swipe.
+* Tap once with one finger to left-click.
+* Tap and hold in the same place to start a click and drag. After a short while, swipe the finger to drag in the direction of the swipe.
+* Tap with two fingers to right-click. 
+	* A reasonably consistent way of getting a right-click is to tap and hold with one finger and then tap with the second finger before releasing both fingers. The timing takes a little practice, but the results are pretty consistent. 
+* Tap with three fingers to open the on-screen keyboard. Only some keyboards work with Moonlight for Android - the [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) seems to work well for everything but the arrow keys.
 
 ##Streaming over the Internet
 
