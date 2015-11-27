@@ -2,6 +2,8 @@
 ## Introduction
 Welcome to **Moonlight** - the open source implementation of NVIDIA Gamestream that allows you to to stream your collection of Steam games from your PC to another device.
 
+**Disclaimer: This app is not affiliated with NVIDIA Corporation. Please do not contact them for support. **
+
 This wiki is open to contributions from our community. Thanks for making Moonlight easier to use!
 
 ## Navigation 
