@@ -61,9 +61,9 @@ Using an external mouse as a relative input on Android requires a rooted device.
 ##Quick Setup Instructions
 1. On the server, download the GeForce Experience software from http://www.geforce.com/geforce-experience/download and install it. The server may need a reboot after installation to finish setup. Make sure GeForce Experience is open, updated, and that you've scanned for games. You should see the NVIDIA icon in your system tray. If you don't, try rebooting your machine or reinstalling GeForce Experience. Moonlight may not be able to pair if the NVIDIA icon isn't shown.
 
-Start up GeForce Experience on the server and navigate to the **Preferences** tab. Then choose the **SHIELD** option. Of the options in **Stream games from [servername] to SHIELD devices**, choose either **On my network** or **On my network and the Internet**. To set up streaming from the Internet, see [Streaming over the Internet](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet) later on in the guide.
+2. Start up GeForce Experience on the server and navigate to the **Preferences** tab. Then choose the **SHIELD** option. Of the options in **Stream games from [servername] to SHIELD devices**, choose either **On my network** or **On my network and the Internet**. To set up streaming from the Internet, see [Streaming over the Internet](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet) later on in the guide.
 
-2. Download, install, and start your client. In most cases, your PC server will show up automatically in the PC list. Click the entry in the PC list (PC: and then click on the **Pair** button) to start pairing. If not, click the plus button and add your PC using its local network IP address. If this doesn't work, try the [troubleshooting steps here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
+3. Download, install, and start your client. In most cases, your PC server will show up automatically in the PC list. Click the entry in the PC list (PC: and then click on the **Pair** button) to start pairing. If not, click the plus button and add your PC using its local network IP address. If this doesn't work, try the [troubleshooting steps here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
 
     * Find the server's local network address
 
@@ -73,9 +73,9 @@ Start up GeForce Experience on the server and navigate to the **Preferences** ta
 
          3. A local network addresses usually takes the form of **192.168.x.yyy**
 
-3. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog. If you don't see a pairing dialog, try the [troubleshooting steps here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
+4. On your PC, enter the PIN displayed on the Android device and accept the pairing dialog. If you don't see a pairing dialog, try the [troubleshooting steps here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
 
-4. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream.
+5. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream.
 
 ##Streaming over the Internet
 
