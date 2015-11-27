@@ -85,7 +85,7 @@ NVIDIA has disabled UPnP support in GFE 2.4.1, so it is necessary to forward por
 
 To find the external IP address of your server, when connected to your network, use a service like http://www.whatismyip.com to determine the IP address another computer uses to talk to you.
 
-	* **Note:** Some Internet Service providers change the external IP address in use by any given subscriber on a regular basis. Since Moonlight needs to connect to the right IP address, this change can cause problems for Moonlight. Using a dynamic DNS service like [No-IP](http://www.noip.com) will give Moonlight a consistent name to use for connecting, even if the IP address that's associated with that name changes a lot. 
+_Note:_ Some Internet Service providers change the external IP address in use by any given subscriber on a regular basis. Since Moonlight needs to connect to the right IP address, this change can cause problems for Moonlight. Using a dynamic DNS service like [No-IP](http://www.noip.com) will give Moonlight a consistent name to use for connecting, even if the IP address that's associated with that name changes a lot. 
 
 To stream over the Internet, in your client: Type the external IP address or name into the IP bar or command line (PC) or, on Android or iOS, tap on the plus key when you see all the possible servers to connect to, then enter in the IP address or name. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream. 
 
