@@ -2,7 +2,7 @@
 ## Introduction
 Welcome to **Moonlight** - the open source implementation of NVIDIA Gamestream that allows you to to stream your collection of Steam games from your PC to another device.
 
-This wiki focuses on the Android implementation of Moonlight.
+This wiki is open to contributions from our community. Thanks for making Moonlight easier to use!
 
 ## Navigation 
 | **[Moonlight Overview](https://github.com/moonlight-stream/moonlight-android/wiki/Moonlight-Overview)** | **[Setup Guide](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide)** | **[Troubleshooting](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting)**|**[Project and Community](https://github.com/moonlight-stream/moonlight-android/wiki/Project-and-Community)**|
