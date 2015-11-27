@@ -1,7 +1,7 @@
 In this guide: 
 * [Prerequisites](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#prerequisites)
 * [Quick Setup Instructions](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#quick-setup-instructions)
-* [Touchscreen Controls for Android or iOS](https://github.com/moonlight-stream-moonlight-android/wiki/Setup-Guide#touchscreen-controls-for-android-or-iOSS)
+* [Touchscreen Controls for Android or iOS](https://github.com/moonlight-stream-moonlight-android/wiki/Setup-Guide#touchscreen-controls-for-android-or-iOS)
 * [Streaming over the Internet](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet)
 * [Using a gamepad connected to the PC instead of the streaming device](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#using-a-gamepad-connected-to-the-pc-instead-of-the-streaming-device)
 * [Adding custom programs that are not automatically found](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#adding-custom-programs-that-are-not-automatically-found)
