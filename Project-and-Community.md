@@ -8,11 +8,13 @@ Who we are:
 * [Michelle Bergeron](https://github.com/mrb113)
 * [Andrew Hennessy](https://github.com/yetanothername)
 
-Email any of us at our firstname@moonlight-stream.com or all of us at info@moonlight-stream.com
+Email any of us at our firstname@moonlight-stream.com or all of us at info@moonlight-stream.com. We do receive a lot of mail, so please check if your answer is described in this wiki first. 
 
 ## Contribute
-This project is being actively developed at [XDA Developers](http://forum.xda-developers.com/showthread.php?t=2505510). We welcome contributions - here's how in three easy steps.
+This project is being actively developed at [XDA Developers](http://forum.xda-developers.com/showthread.php?t=2505510). We welcome code contributions - here's how in three easy steps.
 
 1. Fork us
 2. Write code
 3. Send Pull Requests
+
+Additionally, you can provide more information on this community-curated wiki for others to use.
