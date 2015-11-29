@@ -11,7 +11,7 @@ This wiki is open to contributions from our community. Thanks for making Moonlig
 |:-----:|:-----:|:-----:|:-----:|
 | Introducing Moonlight - what it does and where it came from.  | Step-by-step guide on how to get started with Moonlight. | Guide to troubleshooting Moonlight issues. | About the developers, community, and how to contribute. |
 
-## Questions? Comments? Need Help? 
+## Questions? Comments? Bugs?
 If you can't find your answer in any of the other wiki pages, check out our [Get In Touch](https://github.com/moonlight-stream/moonlight-android/wiki/Get-In-Touch) page.
 
 ***
