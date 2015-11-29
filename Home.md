@@ -15,5 +15,3 @@ This wiki is open to contributions from our community. Thanks for making Moonlig
 If you can't find your answer in any of the other wiki pages, check out our [Get In Touch](https://github.com/moonlight-stream/moonlight-android/wiki/Get-In-Touch) page.
 
 ***
-
-This page under construction - check back soon!
