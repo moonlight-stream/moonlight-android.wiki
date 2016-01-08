@@ -43,6 +43,7 @@ To have a good experience, you need a mid to high-end wireless router with a goo
 
 Most controllers will work just fine, but the following have been tested:
 * Xbox 360 wired/wireless
+* Xbox One wired (with Moonlight's built-in driver)
 * PS3 wired (with Sixaxis Enabler app) or wireless (with SixAxis Controller app)
 * PS4 wired via USB
 * MOGA controller (see note below)
@@ -62,7 +63,7 @@ Using an external mouse as a relative input on Android requires a rooted device.
 ##Quick Setup Instructions
 1. On the server, download the GeForce Experience software from http://www.geforce.com/geforce-experience/download and install it. The server may need a reboot after installation to finish setup. Make sure GeForce Experience is open, updated, and that you've scanned for games. You should see the NVIDIA icon in your system tray. If you don't, try rebooting your machine or reinstalling GeForce Experience. Moonlight may not be able to pair if the NVIDIA icon isn't shown.
 
-2. Start up GeForce Experience on the server and navigate to the **Preferences** tab. Then choose the **SHIELD** option. Of the options in **Stream games from [servername] to SHIELD devices**, choose either **On my network** or **On my network and the Internet**. To set up streaming from the Internet, see [Streaming over the Internet](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet) later on in the guide.
+2. Start up GeForce Experience on the server and navigate to the **Preferences** tab. Then choose the **SHIELD** option. Make sure the **Allow this PC to stream games to SHIELD devices** checkbox is checked. To set up streaming from the Internet, see [Streaming over the Internet](https://github.com/moonlight-stream/moonlight-android/wiki/Setup-Guide#streaming-over-the-internet) later on in the guide.
 
 3. Download, install, and start your client. In most cases, your PC server will show up automatically in the PC list. Click the entry in the PC list (PC: and then click on the **Pair** button) to start pairing. If not, click the plus button and add your PC using its local network IP address. If this doesn't work, try the [troubleshooting steps here](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting).
 
@@ -85,8 +86,7 @@ Moonlight for Android and iOS use the touch screen as a way of controlling the m
 * Swiping across the screen moves the mouse cursor in the direction of the swipe.
 * Tap once with one finger to left-click.
 * Tap and hold in the same place to start a click and drag. After a short while, swipe the finger to drag in the direction of the swipe.
-* Tap with two fingers to right-click. 
-	* A reasonably consistent way of getting a right-click is to tap and hold with one finger and then tap with the second finger before releasing both fingers. The timing takes a little practice, but the results are pretty consistent. 
+* Hold one finger down and tap a second finger to right-click.
 * Tap with three fingers to open the on-screen keyboard. Only some keyboards work with Moonlight for Android - the [Hacker's Keyboard](https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard) seems to work well for everything but the arrow keys.
 
 ##Streaming over the Internet
