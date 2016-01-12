@@ -21,9 +21,10 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 2. Disable your PC's firewall.
 3. Make sure a monitor is connected to your PC and turned on.
 4. Make sure the NVIDIA Streaming Service is enabled and running.
-5. Try removing some games from the search path of GeForce Experience. It can have issues with large game lists.
-6. Check the list of known application compatibility issues above.
-7. If all else fails: uninstall GeForce Experience, reboot, clean install GeForce Experience, and reboot again.
+5. Make sure the NVIDIA tray icon is visible. If it isn't, run "%ProgramFiles%\NVIDIA Corporation\Display\nvtray.exe"
+6. Try removing some games from the search path of GeForce Experience. It can have issues with large game lists.
+7. Check the list of known application compatibility issues above.
+8. If all else fails: uninstall GeForce Experience, reboot, clean install GeForce Experience, and reboot again.
 
 ### No video displayed on device
 1. Reboot your PC and device.
