@@ -93,7 +93,7 @@ Moonlight for Android and iOS use the touch screen as a way of controlling the m
 
 NVIDIA has disabled UPnP support in GFE 2.4.1, so it is necessary to forward ports manually if you're behind a router. Forwarding ports is only required to stream from outside your network. The following ports must be forwarded for streaming to work:
 * TCP 35043, 47984, 47989, 47995, 47996, 48010
-* UDP 47998, 47999, 48000
+* UDP 47998, 47999, 48000, 48010
 
 To find the external IP address of your server, when connected to your network, use a service like http://www.whatismyip.com to determine the IP address another computer uses to talk to you.
 
