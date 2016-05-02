@@ -6,7 +6,7 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 * [Video is choppy or laggy](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting#video-is-choppy-or-laggy)
 * [Apps crash when launched by Moonlight](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting#apps-crash-when-launched-by-moonlight)
 * [Bluetooth-related streaming issues](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting#bluetooth-related-streaming-issues)
-* [Nvidia Stream logo is showing but game is not loading](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting#Nvidia-Stream-logo-is-showing-but-game-is-not-loading)
+* [Nvidia stream is showing but game is not loading](https://github.com/moonlight-stream/moonlight-android/wiki/Troubleshooting#Nvidia-stream-is-showing-but-game-is-not-loading)
 
 ### Known application compatibility issues
 * 3rd party firewalls (known issues with McAfee and Kaspersky)
@@ -47,7 +47,7 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 ### Bluetooth-related streaming issues
 Depending on your phone/tablet, you may have a bad streaming experience if Bluetooth is active while streaming. This is a hardware issue due to the antenna wiring. If you experience this, you can try a USB Ethernet adapter or a controller that connects directly to your Android device via USB OTG.
 
-### Nvidia Stream logo is showing but game is not loading
+### Nvidia stream is showing but game is not loading
 MS eventlog will inform that SS2OSD.dll crashSS2OSD.dll crash failed. this is caused by the Asus Sound driver Sonicradar for adding effects to audio. 
 1. Kill the process
 2. Uninstall the software
