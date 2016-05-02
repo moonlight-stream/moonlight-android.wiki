@@ -46,4 +46,9 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 ### Bluetooth-related streaming issues
 Depending on your phone/tablet, you may have a bad streaming experience if Bluetooth is active while streaming. This is a hardware issue due to the antenna wiring. If you experience this, you can try a USB Ethernet adapter or a controller that connects directly to your Android device via USB OTG.
 
+### Nvidia Stream logo is showing but game is not loading
+MS eventlog will inform that SS2OSD.dll crashSS2OSD.dll crash failed. this is caused by the Asus Sound driver Sonicradar for adding effects to audio. 
+1. Kill the process
+2. Uninstall the software
+
 Still having issues? Check out the [Get In Touch](https://github.com/moonlight-stream/moonlight-android/wiki/Get-In-Touch) page.
