@@ -12,6 +12,7 @@ Troubleshooting guide for Moonlight issues. Look at the troubleshooting steps fo
 * 3rd party firewalls (known issues with McAfee and Kaspersky)
 * DisplayLink dock/display software
 * TeamViewer
+* KinoConsole Server
 * Remote Desktop (streaming fails during and after an RDP session)
 
 ### Moonlight crashes
