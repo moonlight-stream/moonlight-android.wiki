@@ -79,7 +79,7 @@ Using an external mouse as a relative input on Android requires a rooted device.
 
 5. Choose your PC in the PC list and the app list will be displayed where you can select a game to stream.
 
-##Touschreen Controls for Android or iOS
+##Touchscreen Controls for Android or iOS
 
 Moonlight for Android and iOS use the touch screen as a way of controlling the mouse cursor. Multi-touch devices can emulate more mouse functions than single-touch devices.
 
